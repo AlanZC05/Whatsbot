@@ -1,0 +1,6 @@
+2026/03/04-22:44:32.784 6644 Reusing MANIFEST C:\Users\alanm\whatsappbot\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/04-22:44:32.809 6644 Recovering log #4
+2026/03/04-22:44:32.813 6644 Reusing old log C:\Users\alanm\whatsappbot\.wwebjs_auth\session\Default\Local Storage\leveldb/000004.log 
+2026/03/04-22:46:38.660 5bdc Level-0 table #8: started
+2026/03/04-22:46:38.671 5bdc Level-0 table #8: 21081 bytes OK
+2026/03/04-22:46:38.676 5bdc Delete type=0 #4
